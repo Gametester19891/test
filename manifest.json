@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "bundleVersion": "1.0.0",
+  "bundleCode": 10000,
+  "minHostApiVersion": 1,
+  "maxHostApiVersion": 1,
+  "minAppVersions": {
+    "android": 1,
+    "tizen": "2.0.0",
+    "windows": "2.0.0"
+  },
+  "bundleUrl": "https://github.com/dcprodev/vibetube-ota/releases/download/ota-v1.0.0/bundle.js",
+  "fallbackUrls": [],
+  "bundleSizeBytes": 59458,
+  "sha256": "02b889f3e43714414e9b652fbadb0e5533b60d537249440446d354f2a82338af",
+  "ecdsaP256Signature": "SgpNouxhDDeljcHeKSBWHBfUZC0fBzqMFmUSkeAJWS8Nxy/p5zHnb0uXbeWyu6vhteggRyv/Vj/gS1zPneubng==",
+  "keyId": "vibe-ota-2026-k1",
+  "publishedAtUtc": "2026-11-27T06:15:47.882Z",
+  "forceUpdate": false,
+  "changelog": [
+    "Initial unified JS OTA Core v1 (Sport, Movie, LiveTV EPG, Dynamic Tabs & SDUI v1)"
+  ]
+}
